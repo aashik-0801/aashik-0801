@@ -247,8 +247,7 @@ A collection of cybersecurity learning exercises covering Linux, networking and 
 
 ```
 
-
-09 // CONTRIBUTION ACTIVITY
+## `09 // CONTRIBUTION ACTIVITY`
 
 ```text
 ┌─────────────────────────────────────────────────────┐
