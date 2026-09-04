@@ -116,28 +116,30 @@ STATUS      : ONLINE
 <div align="center">
 
 ```text
-                    ┌─────────────────────┐
-                    │    SECURITY LAB     │
-                    └──────────┬──────────┘
-                               │
-             ┌─────────────────┼─────────────────┐
-             │                 │                 │
-             ▼                 ▼                 ▼
-       ┌──────────┐      ┌──────────┐      ┌──────────┐
-       │ NETWORK  │      │  LINUX   │      │   WEB    │
-       └────┬─────┘      └────┬─────┘      └────┬─────┘
-            │                 │                 │
-            ▼                 ▼                 ▼
-        TCP / IP          CLI / OS         WEB BASICS
-        Protocols         Commands         SECURITY
-        Networking        Systems          CONCEPTS
-             │                 │                 │
-             └─────────────────┼─────────────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │   CYBER SECURITY    │
-                    └─────────────────────┘
+                ┌─────────────────┐
+                │  SECURITY LAB   │
+                └────────┬────────┘
+                │
+                ┌─────────────────┼─────────────────┐
+                │                 │                 │
+                ▼                 ▼                 ▼
+        ┌─────────────┐   ┌─────────────┐   ┌─────────────┐
+        │   NETWORK   │   │    LINUX    │   │     WEB     │
+        └──────┬──────┘   └──────┬──────┘   └──────┬──────┘
+        │                 │                 │
+        ▼                 ▼                 ▼
+        ┌─────────────┐   ┌─────────────┐   ┌─────────────┐
+        │   TCP / IP  │   │   CLI / OS  │   │ WEB BASICS  │
+        │   Protocols │   │   Commands  │   │  SECURITY   │
+        │  Networking │   │   Systems   │   │  CONCEPTS   │
+        └──────┬──────┘   └──────┬──────┘   └──────┬──────┘
+        │                 │                 │
+        └─────────────────┼─────────────────┘
+        │
+        ▼
+        ┌────────────────────┐
+        │   CYBER SECURITY   │
+        └────────────────────┘
 ```
 
 </div>
@@ -155,7 +157,7 @@ STATUS      : ONLINE
 ║  [✓] Python Basics                               ║
 ║  [✓] C Programming                               ║
 ║  [✓] Java Fundamentals                           ║
-║  [✓] Linux Fundamentals                          ║
+║  [✓] Linux Fundamentals                          ║ 
 ║                                                  ║
 ║  [→] Networking                                  ║
 ║  [→] Cyber Security Fundamentals                 ║
@@ -309,11 +311,11 @@ A collection of cybersecurity learning exercises covering Linux, networking and 
 ```text
 ┌─────────────────────────────────────────────┐
 │                                             │
-│          SYSTEM STATUS : OPERATIONAL       │
+│          SYSTEM STATUS : OPERATIONAL        │
 │                                             │
-│          USER       : AASHIK               │
-│          NETWORK    : CONNECTED            │
-│          SECURITY   : ACTIVE               │
+│          USER       : AASHIK                │
+│          NETWORK    : CONNECTED             │
+│          SECURITY   : ACTIVE                │
 │                                             │
 └─────────────────────────────────────────────┘
 ```
