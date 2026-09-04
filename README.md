@@ -237,19 +237,22 @@ A collection of cybersecurity learning exercises covering Linux, networking and 
 │                  LANGUAGES I USE                    │
 ├─────────────────────────────────────────────────────┤
 │                                                     │
-│  Python   ████████████████████                     │
-│  C        ███████████████                          │
-│  Java     ██████████████                           │
-│  HTML     ███████████                              │
-│  CSS      █████████                                │
+│  Python   ████████████████████                      │
+│  C        ███████████████                           │
+│  Java     ██████████████                            │
+│  HTML     ███████████                               │
+│  CSS      █████████                                 │
 │                                                     │
 └─────────────────────────────────────────────────────┘
 
+```
 
- 09 // CONTRIBUTION ACTIVITY
 
+09 // CONTRIBUTION ACTIVITY
+
+```text
 ┌─────────────────────────────────────────────────────┐
-│                  ACTIVITY STATUS                   │
+│                  ACTIVITY STATUS                    │
 ├─────────────────────────────────────────────────────┤
 │                                                     │
 │  CODE        →  LEARN                               │
@@ -257,70 +260,68 @@ A collection of cybersecurity learning exercises covering Linux, networking and 
 │  SECURITY    →  PRACTICE                            │
 │  GITHUB      →  CONTRIBUTE                          │
 │                                                     │
-│             SYSTEM STATUS: ACTIVE                  │
+│             SYSTEM STATUS: ACTIVE                   │
 │                                                     │
 └─────────────────────────────────────────────────────┘
 
-  10 // SYSTEM PHILOSOPH
-
-
-┌──────────────────────────────────────────────┐
-│                                              │
-│              CURIOSITY                      │
-│                   ↓                          │
-│              KNOWLEDGE                       │
-│                   ↓                          │
-│                SKILL                         │
-│                   ↓                          │
-│                BUILD                         │
-│                   ↓                          │
-│             EXPERIENCE                       │
-│                   ↓                          │
-│              SECURITY                        │
-│                                              │
-└──────────────────────────────────────────────┘
 ```
 
-### "Don't just use technology. Understand it."
+## `10 // SYSTEM PHILOSOPHY`
+
+```text
+┌─────────────────────────────────────────────┐
+│                                             │
+│                  CURIOSITY                  │
+│                      ↓                      │
+│                  KNOWLEDGE                  │
+│                      ↓                      │
+│                    SKILL                    │
+│                      ↓                      │
+│                    BUILD                    │
+│                      ↓                      │
+│                 EXPERIENCE                  │
+│                      ↓                      │
+│                   SECURITY                  │
+│                                             │
+└─────────────────────────────────────────────┘
+```
 
 </div>
 
----
+
 
 ## `11 // CONNECT`
 
 <div align="center">
 
 <a href="https://github.com/aashik-0801">
-<img src="https://img.shields.io/badge/GITHUB-aashik--0801-00c9a7?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-aashik--0801-00c9a7?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-&nbsp;
-
 <a href="https://www.instagram.com/_ashhh.08__?igsi=NmU0eXFkcjNlcWZz">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-00c9a7?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-00c9a7?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
 
----
 
 <div align="center">
 
 ```text
-╭──────────────────────────────────────────────╮
-│                                              │
-│          SYSTEM STATUS : OPERATIONAL         │
-│                                              │
-│          LEARN • BUILD • SECURE              │
-│                                              │
-│              FUTURE.EXE                      │
-│               LOADING...                     │
-│                                              │
-╰──────────────────────────────────────────────╯
+┌─────────────────────────────────────────────┐
+│                                             │
+│          SYSTEM STATUS : OPERATIONAL       │
+│                                             │
+│          USER       : AASHIK               │
+│          NETWORK    : CONNECTED            │
+│          SECURITY   : ACTIVE               │
+│                                             │
+└─────────────────────────────────────────────┘
 ```
 
-<br>
+
+<div align="center">
+</div>
 
 **Thanks for visiting my profile! 🚀**
 
