@@ -154,14 +154,14 @@ STATUS      : ONLINE
 ║  [✓] Programming Fundamentals                    ║
 ║  [✓] Python Basics                               ║
 ║  [✓] C Programming                               ║
-║  [✓] Java Fundamentals                            ║
-║  [✓] Linux Fundamentals                           ║
+║  [✓] Java Fundamentals                           ║
+║  [✓] Linux Fundamentals                          ║
 ║                                                  ║
 ║  [→] Networking                                  ║
 ║  [→] Cyber Security Fundamentals                 ║
 ║  [→] Ethical Hacking                             ║
 ║  [→] Web Security                                ║
-║  [→] Security Automation                          ║
+║  [→] Security Automation                         ║
 ║                                                  ║
 ║  [ ] Advanced Security Concepts                  ║
 ║  [ ] Digital Forensics                           ║
