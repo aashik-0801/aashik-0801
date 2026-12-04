@@ -1,333 +1,182 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=AASHIK&fontSize=70&fontAlignY=35&desc=CYBER%20SECURITY%20%7C%20PROGRAMMING%20%7C%20LINUX&descAlignY=58&animation=fadeIn&fontColor=ffffff&color=0:050505,50:071a1a,100:00c9a7"/>
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Cyber+Security+Student;Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Linux+%7C+Python+%7C+C+%7C+Java;Curiosity+is+my+favorite+tool." />
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=aashik-0801&label=PROFILE%20VISITORS&color=00c9a7&style=for-the-badge"/>
-
-</div>
-
----
+<!--
+  AASHIK KUMAR - GITHUB PROFILE
+  Cyber Terminal | Cybersecurity | Developer Showcase
+-->
 
 <div align="center">
 
-# ◈ CYBER OPERATIONS DASHBOARD
+<img src="assets/cyberguard-banner.png" width="100%" alt="Aashik Kumar Cybersecurity Banner"/>
 
-### Welcome to my digital workspace.
+<br/>
 
-**Cyber Security • Programming • Linux • Networking**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=750&lines=Cybersecurity+Enthusiast;Developer+%7C+Problem+Solver;Building+Tools.+Exploring+Security.;Think+Secure.+Code+Smart.+Build+Beyond." alt="Typing SVG"/>
+
+<br/>
+
+<img src="assets/cyberguard-logo.png" width="130" alt="CyberGuard Logo"/>
+
+**`THINK SECURE. CODE SMART. BUILD BEYOND LIMITS.`**
 
 </div>
 
 ---
 
-## `01 // IDENTITY`
+## `01` // SYSTEM INFORMATION
 
-<table>
-<tr>
-<td width="50%">
+```bash
+┌──(aashik㉿github)-[~]
+└─$ whoami
 
-### 👨‍💻 ABOUT ME
-
-```text
-NAME        : Aashik Kumar
-USERNAME    : aashik-0801
-ROLE        : Cyber Security Student
-INTERESTS   : Security / Code / Linux
-MINDSET     : Learn → Build → Improve
-STATUS      : ONLINE
+Name       : Aashik Kumar
+Role       : Cybersecurity Student & Developer
+Interests  : Cybersecurity | Development
+Languages  : Python | Java | C | JavaScript
+Project    : CyberGuard
+Mission    : Learn | Build | Secure
+Status     : Always Learning...
 ```
 
-</td>
+## `02` // ABOUT ME
 
-<td width="80%">
+```python
+class Aashik:
+    def __init__(self):
+        self.name = "Aashik Kumar"
+        self.role = "Cybersecurity Student"
+        self.interests = [
+            "Cybersecurity",
+            "Ethical Hacking",
+            "Python Development",
+            "Software Engineering"
+        ]
+        self.current_project = "CyberGuard"
+        self.motto = "Never Stop Learning"
 
-### 🎯 DIRECTION
+    def mission(self):
+        return "Build. Explore. Secure."
 
-```text
-          CURIOSITY
-              ↓
-          KNOWLEDGE
-              ↓
-            SKILL
-              ↓
-            BUILD
-              ↓
-         EXPERIENCE
-              ↓
-           SECURITY
+
+me = Aashik()
+print(me.mission())
 ```
 
-</td>
-</tr>
-</table>
+- 🔐 Exploring cybersecurity and digital security.
+- 💻 Building practical software applications.
+- 🐍 Developing my Python programming skills.
+- 🚀 Creator of **CyberGuard – Personal Security Intelligence**.
+- 🎯 Interested in technology, problem-solving and innovation.
 
 ---
 
-## `02 // CURRENT MISSION`
+## `03` // TECH ARSENAL
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js" alt="Programming Languages"/>
+</p>
+
+### Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,flask,mysql" alt="Tools and Technologies"/>
+</p>
+
+---
+
+## `04` // FEATURED PROJECT
 
 <div align="center">
 
-| FIELD | CURRENT STATE |
-|:---|:---:|
-| 🔐 Cyber Security | `LEARNING` |
-| 🐧 Linux | `EXPLORING` |
-| 🌐 Networking | `LEARNING` |
-| 🐍 Python | `BUILDING` |
-| 💻 C Programming | `PRACTICING` |
-| ☕ Java | `PRACTICING` |
-| 🛡️ Ethical Hacking | `EXPLORING` |
+<a href="https://github.com/aashik-0801/CyberGuard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aashik-0801&repo=CyberGuard&theme=chartreuse-dark&hide_border=true" alt="CyberGuard Repository"/>
+</a>
+
+### 🔐 CyberGuard 3.0.0
+
+**Personal Security Intelligence**
+
+A multi-version cybersecurity toolkit focused on practical security utilities, device intelligence, network information, analytics, recommendations and security reporting.
+
+<a href="https://github.com/aashik-0801/CyberGuard">
+  <img src="https://img.shields.io/badge/EXPLORE-CYBERGUARD-00FF9C?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </div>
 
 ---
 
-## `03 // TOOLKIT`
+## `05` // GITHUB ANALYTICS
 
 <div align="center">
 
-### PROGRAMMING
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aashik-0801&show_icons=true&theme=chartreuse-dark&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
 
-<img src="https://skillicons.dev/icons?i=python,c,java&theme=dark"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=aashik-0801&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak"/>
 
-<br><br>
+<br/>
 
-### SYSTEMS & SECURITY
-
-<img src="https://skillicons.dev/icons?i=linux,kali,bash&theme=dark"/>
-
-<br><br>
-
-### DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,flask,vscode,git,github&theme=dark"/>
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aashik-0801&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top Languages"/>
 
 </div>
 
 ---
 
-## `04 // SECURITY LAB`
+## `06` // CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-```text
-                ┌─────────────────┐
-                │  SECURITY LAB   │
-                └────────┬────────┘
-                │
-                ┌─────────────────┼─────────────────┐
-                │                 │                 │
-                ▼                 ▼                 ▼
-        ┌─────────────┐   ┌─────────────┐   ┌─────────────┐
-        │   NETWORK   │   │    LINUX    │   │     WEB     │
-        └──────┬──────┘   └──────┬──────┘   └──────┬──────┘
-        │                 │                 │
-        ▼                 ▼                 ▼
-        ┌─────────────┐   ┌─────────────┐   ┌─────────────┐
-        │   TCP / IP  │   │   CLI / OS  │   │ WEB BASICS  │
-        │   Protocols │   │   Commands  │   │  SECURITY   │
-        │  Networking │   │   Systems   │   │  CONCEPTS   │
-        └──────┬──────┘   └──────┬──────┘   └──────┬──────┘
-        │                 │                 │
-        └─────────────────┼─────────────────┘
-        │
-        ▼
-        ┌────────────────────┐
-        │   CYBER SECURITY   │
-        └────────────────────┘
-```
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aashik-0801&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="Contribution Activity"/>
+
+### 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/aashik-0801/aashik-0801/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## `05 // LEARNING ROADMAP`
+## `07` // CURRENT OPERATIONS
 
-```text
-╔══════════════════════════════════════════════════╗
-║                 LEARNING ROADMAP                 ║
-╠══════════════════════════════════════════════════╣
-║                                                  ║
-║  [✓] Programming Fundamentals                    ║
-║  [✓] Python Basics                               ║
-║  [✓] C Programming                               ║
-║  [✓] Java Fundamentals                           ║
-║  [✓] Linux Fundamentals                          ║ 
-║                                                  ║
-║  [→] Networking                                  ║
-║  [→] Cyber Security Fundamentals                 ║
-║  [→] Ethical Hacking                             ║
-║  [→] Web Security                                ║
-║  [→] Security Automation                         ║
-║                                                  ║
-║  [ ] Advanced Security Concepts                  ║
-║  [ ] Digital Forensics                           ║
-║  [ ] Security Tool Development                   ║
-║                                                  ║
-╚══════════════════════════════════════════════════╝
+```bash
+[+] Learning Cybersecurity
+[+] Exploring Ethical Hacking
+[+] Developing CyberGuard
+[+] Improving Python Skills
+[+] Exploring New Technologies
+[+] Building New Projects
 
-CURRENT OBJECTIVE : KEEP MOVING FORWARD
+[*] SYSTEM STATUS: LEARNING MODE
 ```
 
 ---
 
-## `06 // PROJECT LAB`
-
-### 🛠️ Smart Complaint Management System
-
-A web-based complaint management application with user and administrative workflows.
-
-**Technology**
-
-`Python` `Flask` `SQLite` `HTML` `CSS` `JavaScript`
-
----
-
-### 💰 Expense Tracker
-
-A simple application concept for recording and organizing personal expenses.
-
-**Focus**
-
-`Python` `UI/UX` `Data Management`
-
----
-
-### 🅿️ Parking Management
-
-A project concept focused on simplifying parking-space discovery and booking.
-
-**Focus**
-
-`Application Development` `Booking Systems` `Automation`
-
----
-
-### 🛡️ Cybersecurity Practice Lab
-
-A collection of cybersecurity learning exercises covering Linux, networking and security fundamentals.
-
-**Focus**
-
-`Linux` `Networking` `Cyber Security`
-
----
-
-## `07 // GITHUB ACTIVITY`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=aashik-0801&show_icons=true&hide_border=true&rank_icon=github&bg_color=050505&title_color=00c9a7&icon_color=00c9a7&text_color=ffffff"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=aashik-0801&hide_border=true&background=050505&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888"/>
-
-</div>
-
----
-
-## `08 // LANGUAGE DISTRIBUTION`
-
-```text
-┌─────────────────────────────────────────────────────┐
-│                  LANGUAGES I USE                    │
-├─────────────────────────────────────────────────────┤
-│                                                     │
-│  Python   ████████████████████                      │
-│  C        ███████████████                           │
-│  Java     ██████████████                            │
-│  HTML     ███████████                               │
-│  CSS      █████████                                 │
-│                                                     │
-└─────────────────────────────────────────────────────┘
-
-```
-
-## `09 // CONTRIBUTION ACTIVITY`
-
-```text
-┌─────────────────────────────────────────────────────┐
-│                  ACTIVITY STATUS                    │
-├─────────────────────────────────────────────────────┤
-│                                                     │
-│  CODE        →  LEARN                               │
-│  PROJECTS    →  BUILD                               │
-│  SECURITY    →  PRACTICE                            │
-│  GITHUB      →  CONTRIBUTE                          │
-│                                                     │
-│             SYSTEM STATUS: ACTIVE                   │
-│                                                     │
-└─────────────────────────────────────────────────────┘
-
-```
-
-## `10 // SYSTEM PHILOSOPHY`
-
-```text
-┌─────────────────────────────────────────────┐
-│                                             │
-│                  CURIOSITY                  │
-│                      ↓                      │
-│                  KNOWLEDGE                  │
-│                      ↓                      │
-│                    SKILL                    │
-│                      ↓                      │
-│                    BUILD                    │
-│                      ↓                      │
-│                 EXPERIENCE                  │
-│                      ↓                      │
-│                   SECURITY                  │
-│                                             │
-└─────────────────────────────────────────────┘
-```
-
-</div>
-
-
-
-## `11 // CONNECT`
+## `08` // CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/aashik-0801">
-  <img src="https://img.shields.io/badge/GITHUB-aashik--0801-00c9a7?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://www.instagram.com/_ashhh.08__?igsi=NmU0eXFkcjNlcWZz">
-  <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-00c9a7?style=for-the-badge&logo=instagram&logoColor=white"/>
+<a href="https://github.com/aashik-0801/CyberGuard">
+  <img src="https://img.shields.io/badge/CyberGuard-00D9FF?style=for-the-badge&logo=github&logoColor=black" alt="CyberGuard"/>
 </a>
 
-</div>
+<br/><br/>
 
+<img src="https://komarev.com/ghpvc/?username=aashik-0801&style=for-the-badge&color=00FF9C&label=PROFILE+VISITORS" alt="Profile Visitors"/>
 
-<div align="center">
+<br/><br/>
 
-```text
-┌─────────────────────────────────────────────┐
-│                                             │
-│          SYSTEM STATUS : OPERATIONAL        │
-│                                             │
-│          USER       : AASHIK                │
-│          NETWORK    : CONNECTED             │
-│          SECURITY   : ACTIVE                │
-│                                             │
-└─────────────────────────────────────────────┘
-```
+### `ACCESS GRANTED`
 
+**Think Secure. Code Smart. Build Beyond Limits.**
 
-<div align="center">
-</div>
+<br/>
 
-**Thanks for visiting my profile! 🚀**
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00c9a7,50:071a1a,100:050505"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:064e3b,100:020617&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
+
+<!-- END OF PROFILE README -->
