@@ -89,44 +89,41 @@ print(me.mission())
 <div align="center">
 
 <a href="https://github.com/aashik-0801/CyberGuard">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aashik-0801&repo=CyberGuard&theme=chartreuse-dark&hide_border=true" alt="CyberGuard Repository"/>
+  <img src="https://img.shields.io/badge/CYBERGUARD-3.0.0-00FF9C?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-### 🔐 CyberGuard 3.0.0
-
+### 🔐 CyberGuard
 **Personal Security Intelligence**
 
-A multi-version cybersecurity toolkit focused on practical security utilities, device intelligence, network information, analytics, recommendations and security reporting.
+A cybersecurity toolkit featuring security utilities, device intelligence,
+network information, analytics and security reporting.
 
 <a href="https://github.com/aashik-0801/CyberGuard">
-  <img src="https://img.shields.io/badge/EXPLORE-CYBERGUARD-00FF9C?style=for-the-badge&logo=github&logoColor=black"/>
+  Explore CyberGuard →
 </a>
 
 </div>
 
----
+## `05` // GITHUB ANALYTICS
 
 ## `05` // GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aashik-0801&show_icons=true&theme=chartreuse-dark&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aashik-0801&theme=chartreuse-dark&hide_border=true" width="80%" alt="GitHub Streak"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=aashik-0801&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak"/>
+<br/><br/>
 
-<br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aashik-0801&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top Languages"/>
+<img src="https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Focus-Cybersecurity-00FF9C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Development-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
 </div>
 
----
 
 ## `06` // CONTRIBUTION ACTIVITY
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aashik-0801&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="Contribution Activity"/>
 
 ### 🐍 Contribution Snake
 
@@ -134,7 +131,6 @@ A multi-version cybersecurity toolkit focused on practical security utilities, d
 
 </div>
 
----
 
 ## `07` // CURRENT OPERATIONS
 
