@@ -104,7 +104,6 @@ network information, analytics and security reporting.
 
 </div>
 
-## `05` // GITHUB ANALYTICS
 
 ## `05` // GITHUB ANALYTICS
 
@@ -120,17 +119,19 @@ network information, analytics and security reporting.
 
 </div>
 
-
 ## `06` // CONTRIBUTION ACTIVITY
 
 <div align="center">
 
 ### 🐍 Contribution Snake
 
-<img src="https://raw.githubusercontent.com/aashik-0801/aashik-0801/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<img
+  src="https://raw.githubusercontent.com/aashik-0801/aashik-0801/output/github-contribution-grid-snake-dark.svg?v=1"
+  width="100%"
+  alt="GitHub Contribution Snake"
+/>
 
 </div>
-
 
 ## `07` // CURRENT OPERATIONS
 
